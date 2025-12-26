@@ -1,0 +1,29 @@
+name: kampus_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Versi paket disesuaikan agar cocok dengan Dart 3.8
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  shared_preferences: ^2.2.0
+  google_fonts: ^6.1.0  # SAYA TURUNKAN KE 6.1.0 AGAR TIDAK ERROR
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Saya turunkan ke versi 2 atau 3 agar lebih aman untuk Flutter lama
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
